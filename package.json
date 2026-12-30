@@ -1,0 +1,10 @@
+{
+  "name": "cvm-minimist-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small two-CVE fixture for CVE Manager scan verification",
+  "main": "index.js",
+  "dependencies": {
+    "minimist": "1.2.0"
+  }
+}
